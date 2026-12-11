@@ -16,26 +16,27 @@ RAG, backend engineering, and real-world applications.
 
 ## 🚀 Featured Projects
 
-### 🧠 MedIntel-AI
-Multimodal RAG-based AI assistant for medical information.
-
-**Tech:** Python · FastAPI · RAG · Pinecone · LLMs
-
-[View Project](YOUR_LINK) · [Live Demo](YOUR_LINK)
-
 ### 🏋️ FitVision AI
 AI-powered fitness trainer using computer vision.
 
 **Tech:** Python · OpenCV · MediaPipe · React · WebRTC
 
-[View Project](YOUR_LINK) · [Live Demo](YOUR_LINK)
+[View Project](https://github.com/Kakumanu-Harshitha/FitVision-AI) 
+
+### 🧠 MedIntel-AI
+Multimodal RAG-based AI assistant for medical information.
+
+**Tech:** Python · FastAPI · RAG · Pinecone · LLMs
+
+[View Project](https://github.com/Kakumanu-Harshitha/MedIntel-AI)
+
 
 ### 🚚 Logistics SQL Agent
 Natural-language interface for querying logistics databases.
 
 **Tech:** Python · SQL · LLM · FastAPI
 
-[View Project](YOUR_LINK)
+[View Project](https://github.com/Kakumanu-Harshitha/Logistics_SQL_Agent)
 
 ---
 
