@@ -63,7 +63,7 @@ PostgreSQL · Pinecone · ChromaDB · Docker · Kubernetes
 
 ## 🧩 DSA
 
-**550+ LeetCode problems**
+**600+ LeetCode problems**
 
 Topics:
 Arrays · Strings · Trees · Graphs · DP · Greedy
